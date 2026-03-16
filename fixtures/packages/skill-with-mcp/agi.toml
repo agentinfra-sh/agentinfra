@@ -1,0 +1,27 @@
+spec = "1"
+
+[package]
+name = "@test/skill-with-mcp"
+version = "1.0.0"
+type = "skill"
+description = "A skill that requires an MCP server"
+entry = "SKILL.md"
+license = "MIT"
+keywords = ["test", "mcp", "google-drive"]
+platforms = ["claude-code", "cursor"]
+
+[author]
+name = "test"
+url = "https://github.com/test"
+
+[dependencies]
+"@test/mcp-package" = "^1.0.0"
+
+[[mcp]]
+name = "google-drive"
+package = "@test/mcp-package"
+setup = "scripts/oauth-setup.sh"
+
+  [mcp.env]
+  GOOGLE_CLIENT_ID = { required = true, description = "Google OAuth client ID" }
+  GOOGLE_CLIENT_SECRET = { required = true, description = "Google OAuth client secret" }

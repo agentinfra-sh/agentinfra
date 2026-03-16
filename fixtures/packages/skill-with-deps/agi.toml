@@ -1,0 +1,19 @@
+spec = "1"
+
+[package]
+name = "@test/skill-with-deps"
+version = "2.1.0"
+type = "skill"
+description = "A skill that depends on other packages"
+entry = "SKILL.md"
+license = "MIT"
+keywords = ["test", "dependencies"]
+platforms = ["claude-code", "cursor"]
+
+[author]
+name = "test"
+url = "https://github.com/test"
+
+[dependencies]
+"@test/simple-skill" = "^1.0.0"
+"@test/helper-skill" = "~0.5.0"

@@ -1,0 +1,6 @@
+{
+  "error": "license_required",
+  "message": "This is a paid package. Purchase a license at https://agentinfra.sh/checkout/@creator/marketing-pack",
+  "package": "@creator/marketing-pack",
+  "price": { "amount": 19900, "currency": "usd" }
+}

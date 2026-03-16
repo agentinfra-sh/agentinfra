@@ -1,0 +1,18 @@
+spec = "1"
+
+[package]
+name = "@test/agent-package"
+version = "1.0.0"
+type = "agent"
+description = "A startup CTO agent persona"
+entry = "agent.md"
+license = "MIT"
+keywords = ["agent", "cto", "startup"]
+platforms = ["claude-code"]
+
+[author]
+name = "test"
+url = "https://github.com/test"
+
+[dependencies]
+"@test/simple-skill" = "^1.0.0"

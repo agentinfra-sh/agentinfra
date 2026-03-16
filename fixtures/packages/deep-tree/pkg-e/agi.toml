@@ -1,0 +1,9 @@
+spec = "1"
+
+[package]
+name = "@test/deep-e"
+version = "1.0.0"
+type = "skill"
+description = "Deep tree leaf - no dependencies"
+entry = "SKILL.md"
+license = "MIT"

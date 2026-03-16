@@ -1,0 +1,8 @@
+spec = "1"
+
+[package]
+name = "@test/bad-version"
+version = "not-a-version"
+type = "skill"
+description = "Invalid semver version"
+entry = "SKILL.md"

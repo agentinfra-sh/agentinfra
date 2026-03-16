@@ -1,0 +1,4 @@
+{
+  "error": "version_conflict",
+  "message": "Version 1.0.0 of @test/simple-skill already exists. Bump the version in agi.toml and try again."
+}

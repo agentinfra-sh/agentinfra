@@ -1,0 +1,4 @@
+{
+  "error": "unauthorized",
+  "message": "Authentication required. Run 'agi login' to authenticate."
+}

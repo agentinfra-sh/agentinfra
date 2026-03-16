@@ -1,0 +1,13 @@
+spec = "1"
+
+[package]
+name = "@test/diamond-a"
+version = "1.0.0"
+type = "skill"
+description = "Diamond root - depends on B and C"
+entry = "SKILL.md"
+license = "MIT"
+
+[dependencies]
+"@test/diamond-b" = "^1.0.0"
+"@test/diamond-c" = "^1.0.0"

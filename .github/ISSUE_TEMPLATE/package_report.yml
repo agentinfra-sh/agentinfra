@@ -1,0 +1,32 @@
+name: Package Report
+description: Report a malicious, broken, or license-violating package
+title: "[Package Report]: "
+labels: ["package-report"]
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package name
+      description: "The full package name (@scope/name)"
+      placeholder: "@scope/package-name"
+    validations:
+      required: true
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Issue type
+      options:
+        - Malicious content
+        - Broken / non-functional
+        - License violation
+        - Spam / low quality
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: "Describe the issue with this package"
+    validations:
+      required: true

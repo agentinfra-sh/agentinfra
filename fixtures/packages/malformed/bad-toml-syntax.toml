@@ -1,0 +1,5 @@
+spec = "1"
+
+[package
+name = @test/bad-syntax
+this is not valid TOML at all !!!

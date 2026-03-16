@@ -1,0 +1,12 @@
+spec = "1"
+
+[package]
+name = "@test/deep-c"
+version = "1.0.0"
+type = "skill"
+description = "Deep tree C - depends on D"
+entry = "SKILL.md"
+license = "MIT"
+
+[dependencies]
+"@test/deep-d" = "^1.0.0"

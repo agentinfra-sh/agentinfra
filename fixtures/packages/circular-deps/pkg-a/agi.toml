@@ -1,0 +1,12 @@
+spec = "1"
+
+[package]
+name = "@test/circular-a"
+version = "1.0.0"
+type = "skill"
+description = "Circular dependency A - depends on B"
+entry = "SKILL.md"
+license = "MIT"
+
+[dependencies]
+"@test/circular-b" = "^1.0.0"

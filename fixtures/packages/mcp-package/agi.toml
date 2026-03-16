@@ -1,0 +1,18 @@
+spec = "1"
+
+[package]
+name = "@test/mcp-package"
+version = "1.0.0"
+type = "mcp"
+description = "Google Drive MCP server configuration"
+entry = "setup.sh"
+license = "MIT"
+keywords = ["mcp", "google-drive"]
+platforms = ["claude-code", "claude-desktop", "cursor"]
+
+[author]
+name = "agentinfra"
+url = "https://github.com/agentinfra-sh"
+
+[publish]
+include = ["setup.sh", "README.md"]

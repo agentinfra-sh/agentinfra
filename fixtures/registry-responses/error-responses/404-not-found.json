@@ -1,0 +1,4 @@
+{
+  "error": "not_found",
+  "message": "Package '@nonexistent/package' not found in the registry."
+}

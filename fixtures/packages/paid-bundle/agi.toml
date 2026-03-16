@@ -1,0 +1,23 @@
+spec = "1"
+
+[package]
+name = "@creator/marketing-pack"
+version = "2.0.0"
+type = "bundle"
+description = "10 marketing skills that turn Claude into a marketing team"
+license = "proprietary"
+platforms = ["claude-code", "cursor", "codex"]
+
+[author]
+name = "creator"
+url = "https://thevibemarketer.com"
+
+[dependencies]
+"@creator/brand-voice" = "^2.0.0"
+"@creator/positioning" = "^2.0.0"
+"@creator/content-strategy" = "^2.0.0"
+
+[pricing]
+amount = 19900
+currency = "usd"
+model = "one_time"

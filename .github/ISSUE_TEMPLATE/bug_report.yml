@@ -1,0 +1,59 @@
+name: Bug Report
+description: Report a bug in the agi CLI
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: CLI version
+      description: "Output of `agi --version`"
+      placeholder: "agi 0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and architecture
+      description: "e.g., macOS 14.2 arm64, Ubuntu 22.04 x64, Windows 11 x64"
+      placeholder: "macOS 14.2 arm64"
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command run
+      description: "The exact command you ran"
+      placeholder: "agi install @scope/package"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: "What you expected to happen"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: "What actually happened"
+    validations:
+      required: true
+  - type: textarea
+    id: manifest
+    attributes:
+      label: agi.toml contents
+      description: "If relevant, paste your agi.toml"
+      render: toml
+    validations:
+      required: false
+  - type: textarea
+    id: error
+    attributes:
+      label: Error output
+      description: "Full error output (run with --verbose if possible)"
+      render: text
+    validations:
+      required: false

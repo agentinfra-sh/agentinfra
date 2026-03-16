@@ -1,0 +1,35 @@
+#!/bin/bash
+set -e
+
+echo "Running pre-commit checks..."
+
+# Rust formatting
+echo "  cargo fmt..."
+cargo fmt --all -- --check
+
+# Rust linting (warnings are errors)
+echo "  cargo clippy..."
+cargo clippy --workspace --all-targets -- -D warnings
+
+# Rust unit tests (fast — lib tests only, no integration)
+echo "  cargo test (unit)..."
+cargo test --workspace --lib --quiet
+
+# Secret detection
+echo "  secret scan..."
+if git diff --cached --diff-filter=ACM -U0 | grep -qiE '(api_key|secret_key|password|token|LK_)["\s]*[:=]'; then
+  echo "BLOCKED: Possible secret detected in staged changes."
+  echo "Review your changes and remove secrets before committing."
+  exit 1
+fi
+
+# TOML validation (if TOML files changed)
+TOML_CHANGED=$(git diff --cached --name-only --diff-filter=ACM | grep '\.toml$' || true)
+if [ -n "$TOML_CHANGED" ]; then
+  if command -v taplo >/dev/null 2>&1; then
+    echo "  taplo validate..."
+    taplo fmt --check $TOML_CHANGED
+  fi
+fi
+
+echo "✓ All pre-commit checks passed."

@@ -1,0 +1,7 @@
+spec = "1"
+
+[package]
+name = "@test/missing-entry"
+version = "1.0.0"
+type = "skill"
+description = "Missing the entry field"

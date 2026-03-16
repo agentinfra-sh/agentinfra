@@ -1,0 +1,8 @@
+spec = "1"
+
+[package]
+name = "@test/unknown-type"
+version = "1.0.0"
+type = "widget"
+description = "Unknown package type"
+entry = "SKILL.md"

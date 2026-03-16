@@ -1,0 +1,8 @@
+spec = "99"
+
+[package]
+name = "@test/bad-spec"
+version = "1.0.0"
+type = "skill"
+description = "Unsupported spec version"
+entry = "SKILL.md"

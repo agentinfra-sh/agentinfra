@@ -1,0 +1,9 @@
+spec = "1"
+
+[package]
+name = "@test/diamond-d"
+version = "1.0.0"
+type = "skill"
+description = "Diamond D - shared leaf"
+entry = "SKILL.md"
+license = "MIT"

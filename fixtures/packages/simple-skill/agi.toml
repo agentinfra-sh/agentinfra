@@ -1,0 +1,15 @@
+spec = "1"
+
+[package]
+name = "@test/simple-skill"
+version = "1.0.0"
+type = "skill"
+description = "A simple test skill for greeting users"
+entry = "SKILL.md"
+license = "MIT"
+keywords = ["test", "greeting"]
+platforms = ["claude-code"]
+
+[author]
+name = "test"
+url = "https://github.com/test"

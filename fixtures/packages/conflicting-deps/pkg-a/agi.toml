@@ -1,0 +1,12 @@
+spec = "1"
+
+[package]
+name = "@test/conflict-a"
+version = "1.0.0"
+type = "skill"
+description = "Package A - depends on dep ^1.0.0"
+entry = "SKILL.md"
+license = "MIT"
+
+[dependencies]
+"@test/shared-dep" = "^1.0.0"

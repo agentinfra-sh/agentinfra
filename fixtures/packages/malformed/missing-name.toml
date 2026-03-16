@@ -1,0 +1,7 @@
+spec = "1"
+
+[package]
+version = "1.0.0"
+type = "skill"
+description = "Missing the required name field"
+entry = "SKILL.md"

@@ -1,0 +1,15 @@
+spec = "1"
+
+[package]
+name = "@test/hook-package"
+version = "0.3.0"
+type = "hook"
+description = "A lint-on-save hook that runs ESLint after file writes"
+entry = "hook.sh"
+license = "MIT"
+keywords = ["hook", "lint", "eslint"]
+platforms = ["claude-code"]
+
+[author]
+name = "test"
+url = "https://github.com/test"

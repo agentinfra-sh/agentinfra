@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "name": "@test/simple-skill",
+      "type": "skill",
+      "description": "A simple test skill for greeting users",
+      "version": "1.0.0",
+      "downloads": 1234,
+      "rating": 4.5
+    },
+    {
+      "name": "@test/skill-with-deps",
+      "type": "skill",
+      "description": "A skill that depends on other packages",
+      "version": "2.1.0",
+      "downloads": 567,
+      "rating": 4.0
+    }
+  ],
+  "total": 2,
+  "page": 1,
+  "per_page": 20
+}
